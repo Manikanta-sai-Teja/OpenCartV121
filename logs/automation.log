@@ -1,0 +1,354 @@
+09:50:43.345 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:50:43.352 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+09:50:43.353 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:50:43.353 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:50:43.354 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:50:43.354 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:50:43.355 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:50:43.355 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:50:43.365 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+09:50:43.381 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 16 ms.
+09:50:43.383 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:50:43.383 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:50:43.384 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:50:43.384 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:50:43.384 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:50:43.384 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:50:43.385 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:50:43.385 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:50:43.386 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:50:43.386 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:50:43.388 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:50:43.388 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:50:43.389 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:50:43.389 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:50:43.392 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:50:43.392 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:50:43.394 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:50:43.394 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:50:43.394 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:50:43.394 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:50:43.401 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\AppData\Local\Temp\testng-eclipse--2083156480\testng-customsuite.xml
+
+09:50:43.429 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 11 ms.
+09:50:43.749 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@1755e85b: 113 ms
+09:50:43.785 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@19553973: 35 ms
+09:50:43.810 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@784b990c: 24 ms
+09:50:43.831 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@62f68dff: 21 ms
+09:50:43.846 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@5c153b9e: 14 ms
+09:50:43.847 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@2a7686a7: 0 ms
+09:52:43.343 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+09:53:00.618 [main] INFO  testCases.TC001_AccountRegestrationTest - starting the TC001_AccountRegestrationTest
+09:53:00.859 [main] INFO  testCases.TC001_AccountRegestrationTest - click the account
+09:53:02.445 [main] INFO  testCases.TC001_AccountRegestrationTest - registerd the account
+09:53:02.451 [main] INFO  testCases.TC001_AccountRegestrationTest - regestring the account by using details
+09:53:07.449 [main] INFO  testCases.TC001_AccountRegestrationTest - Validating expected message
+09:53:47.834 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+09:53:57.639 [main] INFO  testCases.TC001_AccountRegestrationTest - starting the TC001_AccountRegestrationTest
+09:53:57.896 [main] INFO  testCases.TC001_AccountRegestrationTest - click the account
+09:53:58.955 [main] INFO  testCases.TC001_AccountRegestrationTest - registerd the account
+09:53:58.959 [main] INFO  testCases.TC001_AccountRegestrationTest - regestring the account by using details
+09:54:03.437 [main] INFO  testCases.TC001_AccountRegestrationTest - Validating expected message
+10:05:02.788 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\CrossBrowser.xml
+
+10:05:04.948 [main] INFO  testCases.TC001_AccountRegestrationTest - starting the TC001_AccountRegestrationTest
+10:05:05.091 [main] INFO  testCases.TC001_AccountRegestrationTest - click the account
+10:05:05.643 [main] INFO  testCases.TC001_AccountRegestrationTest - registerd the account
+10:05:05.650 [main] INFO  testCases.TC001_AccountRegestrationTest - regestring the account by using details
+10:05:09.020 [main] INFO  testCases.TC001_AccountRegestrationTest - Validating expected message
+10:05:10.881 [main] INFO  testCases.TC001_AccountRegestrationTest - starting the TC001_AccountRegestrationTest
+10:05:10.951 [main] INFO  testCases.TC001_AccountRegestrationTest - click the account
+10:05:11.331 [main] INFO  testCases.TC001_AccountRegestrationTest - registerd the account
+10:05:11.332 [main] INFO  testCases.TC001_AccountRegestrationTest - regestring the account by using details
+10:05:12.077 [main] INFO  testCases.TC001_AccountRegestrationTest - Validating expected message
+10:06:20.190 [main] INFO  testCases.TC001_AccountRegestrationTest - starting the TC001_AccountRegestrationTest
+10:06:20.497 [main] INFO  testCases.TC001_AccountRegestrationTest - click the account
+10:06:22.171 [main] INFO  testCases.TC001_AccountRegestrationTest - registerd the account
+10:06:22.172 [main] INFO  testCases.TC001_AccountRegestrationTest - regestring the account by using details
+10:06:25.764 [main] INFO  testCases.TC001_AccountRegestrationTest - Validating expected message
+10:06:45.600 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\CrossBrowser.xml
+
+10:06:48.813 [TestNG-tests-1] INFO  testCases.TC001_AccountRegestrationTest - starting the TC001_AccountRegestrationTest
+10:06:49.012 [TestNG-tests-2] INFO  testCases.TC001_AccountRegestrationTest - starting the TC001_AccountRegestrationTest
+10:06:49.235 [TestNG-tests-2] INFO  testCases.TC001_AccountRegestrationTest - click the account
+10:06:49.463 [TestNG-tests-1] INFO  testCases.TC001_AccountRegestrationTest - click the account
+10:06:50.117 [TestNG-tests-2] INFO  testCases.TC001_AccountRegestrationTest - registerd the account
+10:06:50.120 [TestNG-tests-2] INFO  testCases.TC001_AccountRegestrationTest - regestring the account by using details
+10:06:50.295 [TestNG-tests-1] INFO  testCases.TC001_AccountRegestrationTest - registerd the account
+10:06:50.297 [TestNG-tests-1] INFO  testCases.TC001_AccountRegestrationTest - regestring the account by using details
+10:06:54.030 [TestNG-tests-2] INFO  testCases.TC001_AccountRegestrationTest - Validating expected message
+10:06:54.122 [TestNG-tests-1] INFO  testCases.TC001_AccountRegestrationTest - Validating expected message
+10:06:54.709 [TestNG-tests-3] INFO  testCases.TC001_AccountRegestrationTest - starting the TC001_AccountRegestrationTest
+10:06:54.880 [TestNG-tests-3] INFO  testCases.TC001_AccountRegestrationTest - click the account
+10:06:55.792 [TestNG-tests-3] INFO  testCases.TC001_AccountRegestrationTest - registerd the account
+10:06:55.793 [TestNG-tests-3] INFO  testCases.TC001_AccountRegestrationTest - regestring the account by using details
+10:06:58.992 [TestNG-tests-3] INFO  testCases.TC001_AccountRegestrationTest - Validating expected message
+14:37:25.361 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+14:37:38.644 [main] INFO  testCases.TC001_AccountRegestrationTest - starting the TC001_AccountRegestrationTest
+14:37:38.911 [main] INFO  testCases.TC001_AccountRegestrationTest - click the account
+14:37:40.381 [main] INFO  testCases.TC001_AccountRegestrationTest - registerd the account
+14:37:40.384 [main] INFO  testCases.TC001_AccountRegestrationTest - regestring the account by using details
+14:37:45.181 [main] INFO  testCases.TC001_AccountRegestrationTest - Validating expected message
+08:37:06.810 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+08:39:26.924 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+08:39:29.031 [main] INFO  testCases.TC002_LoginPage - ******Starting TC002_LoginPage*******
+08:39:30.317 [main] INFO  testCases.TC002_LoginPage - *****finished TC002_LoginPage****
+11:18:54.962 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+11:22:17.762 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+08:33:47.218 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+08:34:07.674 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:34:20.718 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:34:32.599 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:34:32.606 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:34:44.131 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:34:44.137 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:34:56.027 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:34:56.033 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:35:07.814 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:35:19.238 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:35:19.245 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:35:29.472 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:50:04.037 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+08:50:11.768 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:50:23.981 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:50:35.820 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:50:35.829 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:50:47.725 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:50:47.731 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:50:59.432 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:50:59.437 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:51:10.778 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:51:22.065 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:51:22.069 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:51:33.891 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:54:55.373 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+08:55:01.536 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:55:13.745 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:55:25.605 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:55:25.612 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:55:37.143 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:55:37.149 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:55:49.109 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:55:49.119 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:59:12.947 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+08:59:19.494 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:59:22.590 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:59:22.602 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:59:34.402 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:59:34.410 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:59:46.368 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:59:46.375 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:59:58.286 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:59:58.292 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+09:09:17.398 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+09:09:24.115 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+09:09:27.229 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+09:09:27.242 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+09:09:39.117 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+09:09:39.124 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+09:09:51.183 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+09:09:51.190 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+09:10:03.146 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+09:10:03.165 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+09:10:06.047 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+13:19:01.301 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\grouping.xml
+
+13:19:13.867 [main] INFO  testCases.TC001_AccountRegestrationTest - starting the TC001_AccountRegestrationTest
+13:19:14.305 [main] INFO  testCases.TC001_AccountRegestrationTest - click the account
+13:19:15.644 [main] INFO  testCases.TC001_AccountRegestrationTest - registerd the account
+13:19:15.649 [main] INFO  testCases.TC001_AccountRegestrationTest - regestring the account by using details
+13:19:20.229 [main] INFO  testCases.TC001_AccountRegestrationTest - Validating expected message
+13:19:24.553 [main] INFO  testCases.TC002_LoginPage - ******Starting TC002_LoginPage*******
+13:19:27.141 [main] INFO  testCases.TC002_LoginPage - *****finished TC002_LoginPage****
+14:57:14.050 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\grouping.xml] otherwise TestNG may fail or not work as expected.
+14:57:14.442 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\grouping.xml
+
+14:57:18.233 [main] INFO  testCases.TC001_AccountRegestrationTest - starting the TC001_AccountRegestrationTest
+14:57:18.397 [main] INFO  testCases.TC001_AccountRegestrationTest - click the account
+14:57:18.940 [main] INFO  testCases.TC001_AccountRegestrationTest - registerd the account
+14:57:18.944 [main] INFO  testCases.TC001_AccountRegestrationTest - regestring the account by using details
+14:57:22.460 [main] INFO  testCases.TC001_AccountRegestrationTest - Validating expected message
+14:57:24.848 [main] INFO  testCases.TC002_LoginPage - ******Starting TC002_LoginPage*******
+14:57:26.174 [main] INFO  testCases.TC002_LoginPage - *****finished TC002_LoginPage****
+14:58:50.141 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\grouping.xml] otherwise TestNG may fail or not work as expected.
+14:58:50.374 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\grouping.xml
+
+14:58:52.561 [main] INFO  testCases.TC001_AccountRegestrationTest - starting the TC001_AccountRegestrationTest
+14:58:52.698 [main] INFO  testCases.TC001_AccountRegestrationTest - click the account
+14:58:53.220 [main] INFO  testCases.TC001_AccountRegestrationTest - registerd the account
+14:58:53.224 [main] INFO  testCases.TC001_AccountRegestrationTest - regestring the account by using details
+14:58:56.665 [main] INFO  testCases.TC001_AccountRegestrationTest - Validating expected message
+14:58:58.736 [main] INFO  testCases.TC002_LoginPage - ******Starting TC002_LoginPage*******
+14:58:59.989 [main] INFO  testCases.TC002_LoginPage - *****finished TC002_LoginPage****
+15:03:01.806 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\grouping.xml] otherwise TestNG may fail or not work as expected.
+15:03:02.103 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\grouping.xml
+
+15:03:05.349 [main] INFO  testCases.TC001_AccountRegestrationTest - starting the TC001_AccountRegestrationTest
+15:03:05.599 [main] INFO  testCases.TC001_AccountRegestrationTest - click the account
+15:03:06.066 [main] INFO  testCases.TC001_AccountRegestrationTest - registerd the account
+15:03:06.067 [main] INFO  testCases.TC001_AccountRegestrationTest - regestring the account by using details
+15:03:09.420 [main] INFO  testCases.TC001_AccountRegestrationTest - Validating expected message
+15:03:11.777 [main] INFO  testCases.TC002_LoginPage - ******Starting TC002_LoginPage*******
+15:03:13.162 [main] INFO  testCases.TC002_LoginPage - *****finished TC002_LoginPage****
+15:06:33.348 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\grouping.xml] otherwise TestNG may fail or not work as expected.
+15:06:33.571 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\grouping.xml
+
+15:06:35.834 [main] INFO  testCases.TC001_AccountRegestrationTest - starting the TC001_AccountRegestrationTest
+15:06:36.019 [main] INFO  testCases.TC001_AccountRegestrationTest - click the account
+15:06:36.523 [main] INFO  testCases.TC001_AccountRegestrationTest - registerd the account
+15:06:36.524 [main] INFO  testCases.TC001_AccountRegestrationTest - regestring the account by using details
+15:06:37.347 [main] INFO  testCases.TC001_AccountRegestrationTest - Validating expected message
+15:06:41.592 [main] INFO  testCases.TC002_LoginPage - ******Starting TC002_LoginPage*******
+08:30:52.669 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\master.xml] otherwise TestNG may fail or not work as expected.
+08:30:53.034 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+08:32:18.557 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\master.xml] otherwise TestNG may fail or not work as expected.
+08:32:18.862 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+08:33:07.027 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\master.xml] otherwise TestNG may fail or not work as expected.
+08:33:07.321 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+08:34:11.076 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\master.xml] otherwise TestNG may fail or not work as expected.
+08:34:11.354 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+08:35:41.204 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\master.xml] otherwise TestNG may fail or not work as expected.
+08:35:41.511 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+08:36:29.904 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\master.xml] otherwise TestNG may fail or not work as expected.
+08:36:30.216 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+08:36:43.409 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:36:46.999 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:36:47.008 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:36:58.590 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:36:58.595 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:37:10.297 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:37:10.303 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:37:21.868 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:37:21.876 [main] INFO  testCases.TC003_LoginDDT - ***starting TC003_LoginDDT***
+08:37:24.583 [main] INFO  testCases.TC003_LoginDDT - ***finished TC003_LoginDDT***
+08:38:17.643 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\master.xml] otherwise TestNG may fail or not work as expected.
+08:38:18.024 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+08:38:21.294 [main] INFO  testCases.TC001_AccountRegestrationTest - starting the TC001_AccountRegestrationTest
+08:38:21.591 [main] INFO  testCases.TC001_AccountRegestrationTest - click the account
+08:38:22.721 [main] INFO  testCases.TC001_AccountRegestrationTest - registerd the account
+08:38:22.726 [main] INFO  testCases.TC001_AccountRegestrationTest - regestring the account by using details
+08:38:26.797 [main] INFO  testCases.TC001_AccountRegestrationTest - Validating expected message
+08:38:29.275 [main] INFO  testCases.TC002_LoginPage - ******Starting TC002_LoginPage*******
+08:38:31.051 [main] INFO  testCases.TC002_LoginPage - *****finished TC002_LoginPage****
+08:38:52.655 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\master.xml] otherwise TestNG may fail or not work as expected.
+08:38:52.940 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+08:49:09.651 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\master.xml] otherwise TestNG may fail or not work as expected.
+08:49:09.970 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+08:49:14.094 [main] INFO  testCases.TC001_AccountRegestrationTest - starting the TC001_AccountRegestrationTest
+08:49:14.426 [main] INFO  testCases.TC001_AccountRegestrationTest - click the account
+08:49:15.225 [main] INFO  testCases.TC001_AccountRegestrationTest - registerd the account
+08:49:15.228 [main] INFO  testCases.TC001_AccountRegestrationTest - regestring the account by using details
+08:49:19.179 [main] INFO  testCases.TC001_AccountRegestrationTest - Validating expected message
+08:49:21.804 [main] INFO  testCases.TC002_LoginPage - ******Starting TC002_LoginPage*******
+08:49:23.697 [main] INFO  testCases.TC002_LoginPage - *****finished TC002_LoginPage****
+08:49:44.651 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\master.xml] otherwise TestNG may fail or not work as expected.
+08:49:45.006 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+08:49:47.715 [main] INFO  testCases.TC001_AccountRegestrationTest - starting the TC001_AccountRegestrationTest
+08:49:47.963 [main] INFO  testCases.TC001_AccountRegestrationTest - click the account
+08:49:48.666 [main] INFO  testCases.TC001_AccountRegestrationTest - registerd the account
+08:49:48.670 [main] INFO  testCases.TC001_AccountRegestrationTest - regestring the account by using details
+08:49:50.245 [main] INFO  testCases.TC001_AccountRegestrationTest - Validating expected message
+08:49:55.568 [main] INFO  testCases.TC002_LoginPage - ******Starting TC002_LoginPage*******
+08:49:57.754 [main] INFO  testCases.TC002_LoginPage - *****finished TC002_LoginPage****
+08:53:16.541 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\master.xml] otherwise TestNG may fail or not work as expected.
+08:53:16.891 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+08:53:20.331 [main] INFO  testCases.TC001_AccountRegestrationTest - starting the TC001_AccountRegestrationTest
+08:53:20.495 [main] INFO  testCases.TC001_AccountRegestrationTest - click the account
+08:53:21.178 [main] INFO  testCases.TC001_AccountRegestrationTest - registerd the account
+08:53:21.181 [main] INFO  testCases.TC001_AccountRegestrationTest - regestring the account by using details
+08:53:25.185 [main] INFO  testCases.TC001_AccountRegestrationTest - Validating expected message
+08:53:28.284 [main] INFO  testCases.TC002_LoginPage - ******Starting TC002_LoginPage*******
+08:53:30.558 [main] INFO  testCases.TC002_LoginPage - *****finished TC002_LoginPage****
+11:24:32.419 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\grid-browser.xml] otherwise TestNG may fail or not work as expected.
+11:24:33.043 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\grid-browser.xml
+
+11:26:52.536 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\grid-browser.xml] otherwise TestNG may fail or not work as expected.
+11:26:52.905 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\grid-browser.xml
+
+11:27:54.464 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\grid-browser.xml] otherwise TestNG may fail or not work as expected.
+11:27:54.779 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\grid-browser.xml
+
+11:31:43.874 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\grid-browser.xml] otherwise TestNG may fail or not work as expected.
+11:31:44.319 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\grid-browser.xml
+
+08:22:57.079 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\master.xml] otherwise TestNG may fail or not work as expected.
+08:22:57.368 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+08:25:43.758 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\master.xml] otherwise TestNG may fail or not work as expected.
+08:25:44.011 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\pandu\Music\workplace\OpenCartV121\master.xml
+
+08:26:01.414 [main] INFO  testCases.TC001_AccountRegestrationTest - starting the TC001_AccountRegestrationTest
+08:26:01.545 [main] INFO  testCases.TC001_AccountRegestrationTest - click the account
+08:26:02.588 [main] INFO  testCases.TC001_AccountRegestrationTest - registerd the account
+08:26:02.590 [main] INFO  testCases.TC001_AccountRegestrationTest - regestring the account by using details
+08:26:06.258 [main] INFO  testCases.TC001_AccountRegestrationTest - Validating expected message
+08:26:08.245 [main] INFO  testCases.TC002_LoginPage - ******Starting TC002_LoginPage*******
+08:26:09.958 [main] INFO  testCases.TC002_LoginPage - *****finished TC002_LoginPage****
+08:27:09.602 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\pandu\Music\workplace\OpenCartV121\master.xml] otherwise TestNG may fail or not work as expected.
+08:27:12.121 [main] INFO  testCases.TC001_AccountRegestrationTest - starting the TC001_AccountRegestrationTest
+08:27:12.239 [main] INFO  testCases.TC001_AccountRegestrationTest - click the account
+08:27:12.838 [main] INFO  testCases.TC001_AccountRegestrationTest - registerd the account
+08:27:12.840 [main] INFO  testCases.TC001_AccountRegestrationTest - regestring the account by using details
+08:27:13.732 [main] INFO  testCases.TC001_AccountRegestrationTest - Validating expected message
+08:27:18.225 [main] INFO  testCases.TC002_LoginPage - ******Starting TC002_LoginPage*******
+08:27:20.011 [main] INFO  testCases.TC002_LoginPage - *****finished TC002_LoginPage****

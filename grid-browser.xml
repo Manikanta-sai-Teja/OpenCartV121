@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite"  thread-count="5">
+	<listeners>
+		<listener class-name="utilities.ExtentReportManager"/>
+	</listeners>
+  <test name="linux-chrome">
+  	<parameter name="os" value="linux"></parameter>
+  	<parameter name="browser" value="chrome"></parameter>
+  
+    <classes>
+       <class name="testCases.TC001_AccountRegestrationTest"/>
+      <class name="testCases.TC002_LoginPage"/>
+      <!-- <class name="testCases.TC003_LoginDDT"/> -->
+    </classes>
+    </test>
+    
+   <!--  <test name="linux-firefox">
+  	<parameter name="os" value="linux"></parameter>
+  	<parameter name="browser" value="firefox"></parameter>
+  
+    <classes>
+       <class name="testCases.TC001_AccountRegestrationTest"/>
+      <class name="testCases.TC002_LoginPage"/>
+      <class name="testCases.TC003_LoginDDT"/>
+    </classes>
+  </test> Test -->
+  
+</suite> <!-- Suite -->
